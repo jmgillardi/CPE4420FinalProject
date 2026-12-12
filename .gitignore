@@ -1,0 +1,5 @@
+sobel_final
+sobel_showcase
+*.mp4
+__pycache__/
+*.pyc

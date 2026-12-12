@@ -1,0 +1,5 @@
+version,threads,folder
+reference,1,/home/admin/sobel_final/results/run01
+buffered,1,/home/admin/sobel_final/results/run01
+bands,4,/home/admin/sobel_final/results/run01
+persistent,4,/home/admin/sobel_final/results/recovery01/persistent_4t_pvhu3p2h

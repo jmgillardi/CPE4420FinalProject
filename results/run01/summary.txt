@@ -1,0 +1,21 @@
+FINAL PROJECT TIMING RESULTS
+Processing-only steady_clock times; decoding and checksum are excluded.
+Reference is the direct serial three-row streaming implementation.
+Common iterations: 100; independent runs/configuration: 5
+
+Version       Threads   Median ms/frame   Min       Max       Speedup
+reference       1          140.256    137.870  140.469    1.000x
+buffered        1          137.418    137.377  137.487    1.021x
+bands           1          141.429    138.512  141.646    0.992x
+bands           2           72.147     71.384   72.682    1.944x
+bands           3           49.223     49.054   49.670    2.849x
+bands           4           38.054     37.917   38.268    3.686x
+bands           8           43.455     43.178   43.485    3.228x
+persistent      1          140.412    139.150  140.792    0.999x
+persistent      2           72.268     71.868   72.500    1.941x
+persistent      3           48.952     48.833   49.542    2.865x
+persistent      4           37.822     37.537   37.928    3.708x
+persistent      8           38.471     37.867   38.884    3.646x
+
+Measured selection: persistent, 4 threads.
+Use full per-command logs and counter data when interpreting the recommendation.

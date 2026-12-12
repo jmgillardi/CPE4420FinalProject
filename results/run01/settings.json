@@ -1,0 +1,22 @@
+{
+  "video": "/home/admin/sobel_lab7/bbb_sunflower_2160p_60fps_normal.mp4",
+  "output": "results/run01",
+  "frame": 300,
+  "iterations": 100,
+  "runs": 5,
+  "threads": "1,2,3,4,8",
+  "smoke": false,
+  "skip_perf": false,
+  "skip_video": false,
+  "video_seconds": 300,
+  "hashes": {
+    "main.cpp": "e297cf3c4ba5b1d02e81a984d561ece8c3ef326fe9d12843c15fc99c769b0f2f",
+    "Makefile": "1084502d3ff53a8d12d24e2432902f45ef2c63d910e11c12e4edc21f18d5c427",
+    "run_project.py": "9a11d43b5e56dc557c3f343a6d27e4a57de272a2c045dac977ea87a785d25684",
+    "README.txt": "f867aa3a0185717e896623788cd3de6a7db27bde2df30d0440de1d843c5f9e50",
+    "HYPOTHESES.txt": "29db33b430871b8655ede79d23277e646226a45d687becf9bafb08e117c0f6e1",
+    "tests.py": "9f4b8332449f195b5472133aac8a22751bf94e10d2f3c421af89e3ce9bdce618",
+    "sobel_final": "8808124fe5b121fba911720c253822df7c8a76ada1a08bee7d0be6615ac7802f"
+  },
+  "video_bytes": 673223862
+}

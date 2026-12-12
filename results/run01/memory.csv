@@ -1,0 +1,13 @@
+version,threads,gray_buffer_bytes,gray_pixels_per_iteration,halo_gray_pixels_per_iteration
+reference,1,11520,8294400,0
+buffered,1,8294400,8294400,0
+bands,1,11520,8294400,0
+bands,2,23040,8302080,7680
+bands,3,34560,8309760,15360
+bands,4,46080,8317440,23040
+bands,8,92160,8348160,53760
+persistent,1,11520,8294400,0
+persistent,2,23040,8302080,7680
+persistent,3,34560,8309760,15360
+persistent,4,46080,8317440,23040
+persistent,8,92160,8348160,53760

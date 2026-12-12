@@ -1,0 +1,1 @@
+Counter attempts completed with clean warning flags. Check availability files for unsupported events.

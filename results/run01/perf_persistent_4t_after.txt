@@ -1,0 +1,2 @@
+temp=80.8'C
+throttled=0x80008

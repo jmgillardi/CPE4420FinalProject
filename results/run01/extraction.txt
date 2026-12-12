@@ -1,0 +1,8 @@
+$ /home/admin/sobel_final/sobel_final --mode extract --input /home/admin/sobel_lab7/bbb_sunflower_2160p_60fps_normal.mp4 --frame 300 --output /home/admin/sobel_final/results/run01/input.png
+Decoded frame 50/300
+Decoded frame 100/300
+Decoded frame 150/300
+Decoded frame 200/300
+Decoded frame 250/300
+Decoded frame 300/300
+RESULT {"mode":"extract","width":3840,"height":2160,"frame":300,"output":"/home/admin/sobel_final/results/run01/input.png"}

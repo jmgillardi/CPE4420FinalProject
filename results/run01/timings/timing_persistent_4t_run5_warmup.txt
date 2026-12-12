@@ -1,0 +1,2 @@
+$ /home/admin/sobel_final/sobel_final --mode benchmark --input /home/admin/sobel_final/results/run01/input.png --version persistent --threads 4 --iterations 100
+RESULT {"mode":"benchmark","version":"persistent","threads":4,"width":3840,"height":2160,"output_width":3838,"output_height":2158,"gray_buffer_bytes":46080,"gray_pixels_per_iteration":8317440,"halo_gray_pixels_per_iteration":23040,"compiler":"14.2.0","opencv":"4.10.0","iterations":100,"requested_iterations":100,"elapsed_ms":3776.138630000,"ms_per_frame":37.761386300,"checksum":"17792113858076571341","complete":true}

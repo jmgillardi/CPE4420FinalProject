@@ -1,0 +1,37 @@
+WRITE PREDICTIONS BEFORE COLLECTING RESULTS
+
+Reference: serial three-row streaming on the calling thread, as proposed.
+
+Change 1: independent horizontal streaming bands
+Each worker performs grayscale and Sobel with private line buffers and
+independently computed halo rows. Predict lower elapsed time as up to four
+cores share the work. Predict similar aggregate instructions plus a small
+increase for halos and thread management. Private buffers retain short-term
+reuse; their total grayscale storage is 3*N*W bytes, versus 3*W for serial
+streaming. Count halo pixels and compare cache counts per frame. A lower
+cache miss rate is not guaranteed. These are changes to partitioning and
+buffer ownership, in addition to evaluating different worker counts.
+
+Change 2: persistent workers
+Keep exactly the same bands, arithmetic, buffers, and requested worker
+count, but create workers once. Predict less repeated thread-management
+work and possibly lower processing time and instructions per frame than
+fresh-thread bands. Condition-variable wakeups, locking, completion
+coordination, and scheduling may erase that benefit. A slowdown is valid.
+
+Additional memory control: buffered grayscale
+Compare one complete grayscale image with serial three-row streaming,
+keeping one calling thread and the same arithmetic. Gray storage is W*H
+versus 3*W bytes. Predict improved short-term grayscale reuse for streaming;
+cache events and time may change, but cannot prove DRAM bandwidth limits.
+This extra control supports the required memory investigation. It does not
+replace the proposed independent-band and persistent-worker comparisons.
+
+Measurements to inspect
+- Median, min, max, range, and speedup from five separate processing runs.
+- Cycles/frame, instructions/frame, IPC, task clock, cache references/misses.
+- Aggregate counts can stay constant while parallel elapsed time falls.
+- Cache miss counts and percentages must be interpreted with reference counts.
+- Perf counts the full process; the primary timer covers only repeated work.
+- Final video algorithm FPS and separate end-to-end FPS over >=300 wall seconds
+  or until EOF. Neither the proposal nor earlier lab times are new results.

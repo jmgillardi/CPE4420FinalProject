@@ -1,0 +1,6 @@
+version,threads,event,valid_runs,median_count_per_frame,unit
+persistent,4,cycles:u,5,263928066.21,unspecified
+persistent,4,instructions:u,5,433065808.59,unspecified
+persistent,4,cache-references:u,5,120311885.07,unspecified
+persistent,4,cache-misses:u,5,672061.11,unspecified
+persistent,4,task-clock:u,5,148495761.03,unspecified

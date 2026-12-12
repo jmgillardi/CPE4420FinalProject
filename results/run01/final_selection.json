@@ -1,0 +1,8 @@
+{
+  "version": "persistent",
+  "threads": 4,
+  "smoke_only": false,
+  "basis": "Lowest median processing time among validated measured configurations.",
+  "median_ms_per_frame": 37.82242343,
+  "speedup_vs_reference": 3.708268354342201
+}

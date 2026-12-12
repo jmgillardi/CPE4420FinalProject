@@ -1,0 +1,2 @@
+temp=66.7'C
+throttled=0x0

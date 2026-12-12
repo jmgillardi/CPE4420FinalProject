@@ -1,0 +1,506 @@
+$ /home/admin/sobel_final/sobel_final --self-test
+SELF_HASH reference 1 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST reference 1 3x3 PASS
+SELF_HASH buffered 1 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST buffered 1 3x3 PASS
+SELF_HASH bands 1 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 1 3x3 PASS
+SELF_HASH bands 2 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 2 3x3 PASS
+SELF_HASH bands 3 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 3 3x3 PASS
+SELF_HASH bands 4 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 4 3x3 PASS
+SELF_HASH bands 8 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 8 3x3 PASS
+SELF_HASH persistent 1 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 1 3x3 PASS
+SELF_HASH persistent 2 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 2 3x3 PASS
+SELF_HASH persistent 3 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 3 3x3 PASS
+SELF_HASH persistent 4 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 4 3x3 PASS
+SELF_HASH persistent 8 3x3 pattern=0 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 3x3 pattern=1 reference=12638153115695167455 actual=12638153115695167455 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 3x3 pattern=2 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 3x3 pattern=3 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 3x3 pattern=4 reference=12638219086392860115 actual=12638219086392860115 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 3x3 pattern=5 reference=12638352127299873646 actual=12638352127299873646 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 8 3x3 PASS
+SELF_HASH reference 1 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST reference 1 5x4 PASS
+SELF_HASH buffered 1 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST buffered 1 5x4 PASS
+SELF_HASH bands 1 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 1 5x4 PASS
+SELF_HASH bands 2 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 2 5x4 PASS
+SELF_HASH bands 3 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 3 5x4 PASS
+SELF_HASH bands 4 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 4 5x4 PASS
+SELF_HASH bands 8 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 8 5x4 PASS
+SELF_HASH persistent 1 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 1 5x4 PASS
+SELF_HASH persistent 2 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 2 5x4 PASS
+SELF_HASH persistent 3 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 3 5x4 PASS
+SELF_HASH persistent 4 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 4 5x4 PASS
+SELF_HASH persistent 8 5x4 pattern=0 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 5x4 pattern=1 reference=15556837164214743357 actual=15556837164214743357 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 5x4 pattern=2 reference=5753177885913341077 actual=5753177885913341077 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 5x4 pattern=3 reference=8107947911079523951 actual=8107947911079523951 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 5x4 pattern=4 reference=6825175454288160373 actual=6825175454288160373 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 5x4 pattern=5 reference=14695316528091180032 actual=14695316528091180032 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 8 5x4 PASS
+SELF_HASH reference 1 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST reference 1 7x5 PASS
+SELF_HASH buffered 1 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST buffered 1 7x5 PASS
+SELF_HASH bands 1 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 1 7x5 PASS
+SELF_HASH bands 2 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 2 7x5 PASS
+SELF_HASH bands 3 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 3 7x5 PASS
+SELF_HASH bands 4 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 4 7x5 PASS
+SELF_HASH bands 8 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 8 7x5 PASS
+SELF_HASH persistent 1 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 1 7x5 PASS
+SELF_HASH persistent 2 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 2 7x5 PASS
+SELF_HASH persistent 3 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 3 7x5 PASS
+SELF_HASH persistent 4 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 4 7x5 PASS
+SELF_HASH persistent 8 7x5 pattern=0 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 7x5 pattern=1 reference=3364361428003849607 actual=3364361428003849607 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 7x5 pattern=2 reference=12963347030785632245 actual=12963347030785632245 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 7x5 pattern=3 reference=6019711060410532561 actual=6019711060410532561 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 7x5 pattern=4 reference=16916061077801423875 actual=16916061077801423875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 7x5 pattern=5 reference=346979456247917989 actual=346979456247917989 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 8 7x5 PASS
+SELF_HASH reference 1 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST reference 1 31x19 PASS
+SELF_HASH buffered 1 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST buffered 1 31x19 PASS
+SELF_HASH bands 1 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 1 31x19 PASS
+SELF_HASH bands 2 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 2 31x19 PASS
+SELF_HASH bands 3 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 3 31x19 PASS
+SELF_HASH bands 4 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 4 31x19 PASS
+SELF_HASH bands 8 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 8 31x19 PASS
+SELF_HASH persistent 1 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 1 31x19 PASS
+SELF_HASH persistent 2 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 2 31x19 PASS
+SELF_HASH persistent 3 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 3 31x19 PASS
+SELF_HASH persistent 4 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 4 31x19 PASS
+SELF_HASH persistent 8 31x19 pattern=0 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 31x19 pattern=1 reference=983575077201627567 actual=983575077201627567 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 31x19 pattern=2 reference=9951395096042660597 actual=9951395096042660597 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 31x19 pattern=3 reference=9806347593932043629 actual=9806347593932043629 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 31x19 pattern=4 reference=1529425088303265959 actual=1529425088303265959 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 31x19 pattern=5 reference=2183003107951247830 actual=2183003107951247830 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 8 31x19 PASS
+SELF_HASH reference 1 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST reference 1 43x27 PASS
+SELF_HASH buffered 1 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST buffered 1 43x27 PASS
+SELF_HASH bands 1 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 1 43x27 PASS
+SELF_HASH bands 2 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 2 43x27 PASS
+SELF_HASH bands 3 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 3 43x27 PASS
+SELF_HASH bands 4 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 4 43x27 PASS
+SELF_HASH bands 8 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 8 43x27 PASS
+SELF_HASH persistent 1 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 1 43x27 PASS
+SELF_HASH persistent 2 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 2 43x27 PASS
+SELF_HASH persistent 3 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 3 43x27 PASS
+SELF_HASH persistent 4 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 4 43x27 PASS
+SELF_HASH persistent 8 43x27 pattern=0 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 43x27 pattern=1 reference=4278167583795685343 actual=4278167583795685343 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 43x27 pattern=2 reference=10123902247869897109 actual=10123902247869897109 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 43x27 pattern=3 reference=10850932200356829093 actual=10850932200356829093 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 43x27 pattern=4 reference=3576005201164918799 actual=3576005201164918799 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 43x27 pattern=5 reference=13588306715579790071 actual=13588306715579790071 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 8 43x27 PASS
+SELF_HASH reference 1 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH reference 1 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST reference 1 64x35 PASS
+SELF_HASH buffered 1 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH buffered 1 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST buffered 1 64x35 PASS
+SELF_HASH bands 1 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 1 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 1 64x35 PASS
+SELF_HASH bands 2 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 2 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 2 64x35 PASS
+SELF_HASH bands 3 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 3 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 3 64x35 PASS
+SELF_HASH bands 4 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 4 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 4 64x35 PASS
+SELF_HASH bands 8 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH bands 8 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST bands 8 64x35 PASS
+SELF_HASH persistent 1 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 1 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 1 64x35 PASS
+SELF_HASH persistent 2 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 2 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 2 64x35 PASS
+SELF_HASH persistent 3 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 3 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 3 64x35 PASS
+SELF_HASH persistent 4 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 4 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 4 64x35 PASS
+SELF_HASH persistent 8 64x35 pattern=0 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 64x35 pattern=1 reference=8066747661148437405 actual=8066747661148437405 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 64x35 pattern=2 reference=146223733541659875 actual=146223733541659875 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 64x35 pattern=3 reference=11929980663527172993 actual=11929980663527172993 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 64x35 pattern=4 reference=279981098667680565 actual=279981098667680565 max_difference=0 differing_pixels=0 PASS
+SELF_HASH persistent 8 64x35 pattern=5 reference=14330729650211620741 actual=14330729650211620741 max_difference=0 differing_pixels=0 PASS
+SELF_TEST persistent 8 64x35 PASS
+RESULT {"mode":"self-test","pass":true,"comparisons":1296}
